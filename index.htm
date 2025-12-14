@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروع ريادة أعمال الحاسب - هاني الغامدي</title>
+
+    <style>
+        body {
+            direction: rtl;
+            font-family: Tahoma, sans-serif;
+            background: #f4f6fb;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg,#3f51b5,#5c6bc0);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 { margin: 0; }
+        header p { margin: 8px 0; }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 0;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #3f51b5;
+            margin-top: 0;
+        }
+
+        pre {
+            background: #eee;
+            padding: 12px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        .video-box {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .video-box iframe {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        button {
+            background: #3f51b5;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #303f9f;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+            width: 140px;
+        }
+
+        footer {
+            background: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+        }
+    </style>
+
+    <script>
+        function interactiveExample() {
+            let name = prompt("أدخل اسمك:");
+            let age = prompt("أدخل عمرك:");
+            alert("مرحباً " + name + "، عمرك " + age + " سنة");
+        }
+
+        function exerciseExample() {
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerText =
+                "الناتج: " + (n1 + n2);
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>مشروع موقع تعليمي لتعلم البرمجة</h1>
+    <p>مقرر: ريادة أعمال الحاسب وتقنية المعلومات</p>
+    <nav>
+        <ul>
+            <li><a href="#info">بيانات المشروع</a></li>
+            <li><a href="#lessons">الدروس</a></li>
+            <li><a href="#exercises">التمارين</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container" id="info">
+    <div class="card">
+        <h2>📄 بيانات المشروع</h2>
+        <p><strong>اسم الطالب:</strong> هاني حامد عباد الغامدي</p>
+        <p><strong>اسم المشروع:</strong> موقع تعليمي لتعلم البرمجة</p>
+        <p><strong>المقرر:</strong> ريادة أعمال الحاسب وتقنية المعلومات</p>
+        <p><strong>رقم التدريب:</strong> 445157703</p>
+        <p><strong>سنة التنفيذ:</strong> 2025</p>
+    </div>
+</div>
+
+<div class="container" id="lessons">
+
+    <div class="card">
+        <h2>📌 الدرس الأول: المتغيرات Variables</h2>
+        <p>المتغير هو مكان يتم فيه تخزين البيانات مثل الأرقام والنصوص.</p>
+        <pre><code>
+let age = 20;
+let name = "Hani";
+let isStudent = true;
+        </code></pre>
+
+        <button onclick="interactiveExample()">جرب المثال</button>
+
+        <div class="video-box">
+            <iframe
+                src="https://www.youtube.com/embed/2eebptXfEvw"
+                title="شرح المتغيرات في JavaScript"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📌 الدرس الثاني: الجمل الشرطية If</h2>
+        <pre><code>
+let grade = 75;
+
+if (grade >= 90) {
+    console.log("ممتاز");
+} else if (grade >= 60) {
+    console.log("جيد");
+} else {
+    console.log("راسب");
+}
+        </code></pre>
+
+        <div class="video-box">
+            <iframe
+                src="https://www.youtube.com/embed/3ZDQ0Cj4MJU"
+                title="شرح الجمل الشرطية If في JavaScript"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📌 الدرس الثالث: حلقات التكرار Loops</h2>
+        <pre><code>
+for (let i = 1; i <= 5; i++) {
+    console.log("العدد: " + i);
+}
+        </code></pre>
+
+        <div class="video-box">
+            <iframe
+                src="https://www.youtube.com/embed/lf2xbH5phB4"
+                title="شرح حلقات التكرار في JavaScript"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+</div>
+
+<div class="container" id="exercises">
+    <div class="card">
+        <h2>📝 تمرين تطبيقي: جمع رقمين</h2>
+        <p>أدخل رقمين وسيتم حساب المجموع مباشرة:</p>
+
+        <input type="number" id="num1" placeholder="الرقم الأول">
+        <input type="number" id="num2" placeholder="الرقم الثاني">
+        <br>
+        <button onclick="exerciseExample()">احسب الناتج</button>
+
+        <p id="result" style="font-weight:bold;"></p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 — مشروع جامعي | هاني الغامدي</p>
+</footer>
+
+</body>
+</html>
